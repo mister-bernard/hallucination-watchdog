@@ -1,0 +1,43 @@
+{
+  "workspace": "~/my-agent-workspace",
+  "env_file": "~/my-agent-workspace/.env",
+  "report_dir": "./reports",
+  "checks": {
+    "twitter": {
+      "enabled": false,
+      "bearer_token_env": "X_BEARER_TOKEN",
+      "watchlist_file": "twitter-watchlist.json"
+    },
+    "file_paths": {
+      "enabled": true,
+      "skip_dirs": ["node_modules", ".git", "docs"],
+      "skip_files": ["DESIGN.md", "README.md"],
+      "path_prefixes": ["~/my-agent-workspace"]
+    },
+    "env_vars": {
+      "enabled": true,
+      "skip_dirs": ["node_modules", ".git", "docs"],
+      "skip_files": ["README.md"]
+    },
+    "memory": {
+      "enabled": true,
+      "max_lines": 300,
+      "memory_file": "MEMORY.md",
+      "facts_file": "memory/facts.md"
+    },
+    "urls": {
+      "enabled": true,
+      "max_checks": 20,
+      "timeout": 10,
+      "post_only_urls": []
+    },
+    "commands": {
+      "enabled": true,
+      "expected": ["python3", "node", "curl", "git", "jq"]
+    },
+    "services": {
+      "enabled": false,
+      "expected": []
+    }
+  }
+}
