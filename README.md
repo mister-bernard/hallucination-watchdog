@@ -22,7 +22,7 @@ Hallucination Watchdog catches these errors before they cause damage.
 
 ```bash
 # Clone
-git clone https://github.com/mr-bernard-1969/hallucination-watchdog.git
+git clone https://github.com/mister-bernard/hallucination-watchdog.git
 cd hallucination-watchdog
 
 # Copy and configure
